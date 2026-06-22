@@ -1,0 +1,29 @@
+experimento:
+  nome: resnet15
+
+semente: 42
+
+conjuntoDados:
+  tamanhoLote: 128
+  numeroTrabalhadores: 4
+  diretorioDados: ./dados
+
+modelo:
+  profundidade: 15
+  numeroClasses: 10
+
+treinamento:
+  epocas: 100
+  paradaAntecipada:
+    paciencia: 5
+    deltaMinimo: 0.001
+
+otimizador:
+  tipo: adam
+  taxaAprendizado: 0.001
+  decaimentoPeso: 0.0001
+
+agendador:
+  tipo: cosseno
+
+dispositivo: cuda
